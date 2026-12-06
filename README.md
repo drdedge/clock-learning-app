@@ -1,5 +1,7 @@
 # Kids Learning App
 
+**Live:** https://drdedge.github.io/clock-learning-app/ · **Write-up:** https://dave-edgeley.uk/#projects/clock · **Status:** active
+
 A collection of small learning games built with **React** and **Tailwind CSS**. The app helps children practice concepts like telling time, counting money and working with fractions.
 
 ## Project Overview
